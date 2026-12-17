@@ -1,6 +1,7 @@
 from PIL import Image, ImageDraw, ImageFont
 import subprocess, math, pathlib
-P=pathlib.Path(__file__).parent/'assets'
+P=pathlib.Path(__file__).parent.parent/'assets'
+P.mkdir(parents=True,exist_ok=True)
 W,H=720,406
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
 BOLD='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
